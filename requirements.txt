@@ -1,0 +1,7 @@
+streamlit
+python-docx
+cryptography
+qrcode[pil]
+pillow
+opencv-python
+numpy
