@@ -3,5 +3,5 @@ python-docx
 cryptography
 qrcode[pil]
 pillow
-opencv-python
+opencv-python-headless
 numpy
